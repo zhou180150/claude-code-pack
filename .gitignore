@@ -1,0 +1,16 @@
+# 构建产出（不进仓库）
+_internal/node/
+_internal/preinstalled/
+
+# 压缩包 / 镜像
+*.zip
+*.iso
+*.vdi
+*.7z
+
+# npm 缓存
+npm-cache/
+
+# 系统文件
+Thumbs.db
+.DS_Store
